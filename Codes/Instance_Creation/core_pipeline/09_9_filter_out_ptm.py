@@ -7,16 +7,20 @@ Drops rows where the 'gene' is actually a PTM chemical-group name that got mista
 Expects: row_site_gene_sep.xlsx (step 8).
 Produces: updated_row_site_gene_sep.xlsx.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 
+import os
+import sys
 import pandas as pd
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import config
+
 # Load the Excel file
-file_path = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/row_site_gene_sep.xlsx"
+file_path = config.ROW_SITE_GENE_SEP_FILE
 df = pd.read_excel(file_path)
 
 # Remove: SUMO, SUMO1, SUMO-1, SUMO_1, SUMO 1, SUMO2/3, etc., UFM1 (any case/spacing),
@@ -38,6 +42,6 @@ def filter_out_sumo_genes(df):
 df_filtered = filter_out_sumo_genes(df)
 
 # Save the filtered DataFrame to a new Excel file
-output_file = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/updated_row_site_gene_sep.xlsx"
+output_file = config.UPDATED_ROW_SITE_GENE_SEP_FILE
 df_filtered.to_excel(output_file, index=False)
 print(f"Filtered data saved to: {output_file}")

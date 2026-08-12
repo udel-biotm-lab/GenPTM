@@ -8,7 +8,7 @@ Run the whole thing with:
 bash run_pipeline.sh
 ```
 
-which walks through the 12 scripts in `core_pipeline/`, in order. Here's
+which walks through the 13 scripts in `core_pipeline/`, in order. Here's
 what each one does:
 
 | # | Script | What it does |
@@ -25,17 +25,17 @@ what each one does:
 | 10 | `10_10_sent_fill.py` | Attaches the full sentence text to every row |
 | 11 | `11_14_html_file.py` | Builds a colour-highlighted HTML file for a human to review |
 | 12 | `12_annotation_file.py` | Parses the reviewed HTML back into `[E]...[/E]`-tagged spreadsheets |
+| 13 | `13_apply_mapping.py` | Replaces PTM-specific words with the `MODIFICATION`/`GROUP`/`PROTEIN`/`SITE` placeholders (Table 1) |
 
-## One thing this doesn't do automatically
+## Mapping tables
 
-The paper describes replacing PTM-specific words with generic
-`MODIFICATION` / `GROUP` placeholders (Section 3.2.1, Table 1). That step
-isn't a script here -- in practice it happens by hand, during the expert
-labeling pass described in Section 4.1, on the output of step 12. If
-you're adding a PTM type that isn't already covered, you'll want to build
-or extend that mapping yourself and apply it to the
-`Sent_Text_Annotated` column of `extracted_entities_annotated.xlsx`
-before labeling instances.
+Step 13 needs a mapping table for the PTM you're processing --
+`mapping_tables/` has one `Trigger` -> `Replaced_String` spreadsheet per
+PTM type (e.g. `sumo_trigger.xlsx`, `Trig_Replace_AMP.xlsx`). Point
+`MAPPING_TABLE` in `config.py` at the table for your PTM. If you're
+adding a PTM type that isn't covered yet, build a new table with the
+same two columns and add it to `mapping_tables/`. Instances still get
+labeled by hand afterward, per Section 4.1.
 
 ## What's in `auxiliary/`
 
@@ -49,13 +49,12 @@ up data for a new PTM, even though they're outside the numbered flow.
 
 ## Before you run this
 
-Almost every script here has an absolute path baked in from the original
-author's machine (`/home/shovan/nlputils/EDG_framework/...`). Go through
-`core_pipeline/` and update the paths near the top of each file to point
-at wherever you're keeping your own data, and keep the filenames each
-script reads and writes consistent with the table above, so step *N*'s
-output actually lines up with what step *N+1* expects.
+Every script reads its file paths from `config.py`, so that's the one
+file to edit:
 
-`3_site_detector_tool.py` also needs a MongoDB instance populated with
-its site-pattern lexicon -- see the comments in that script for the
-expected schema.
+- Put your PMIDs in `pmids.txt` (one per line) -- `config.py` points
+  step 1 at it.
+- Set `MAPPING_TABLE` to the table for the PTM you're processing (see
+  Mapping tables above).
+- Everything in between reads and writes to `Outputs/`, created next to
+  this README the first time you run the pipeline.

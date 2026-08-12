@@ -7,17 +7,21 @@ Explodes the combined table so every candidate protein or site mention gets its 
 Expects: output_combined_data.xlsx (step 7).
 Produces: row_site_gene_sep.xlsx.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 
+import os
+import sys
 import pandas as pd
 import re
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import config
+
 # Load the Excel file
-file_path = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/output_combined_data.xlsx"
+file_path = config.COMBINED_DATA_FILE
 df = pd.read_excel(file_path, sheet_name='Sheet1')
 
 def split_and_mark_individual_mentions_no_duplicates(df):
@@ -75,7 +79,7 @@ def split_and_mark_individual_mentions_no_duplicates(df):
 expanded_df = split_and_mark_individual_mentions_no_duplicates(df)
 
 # Save the expanded DataFrame to a new Excel file
-output_file = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/row_site_gene_sep.xlsx"
+output_file = config.ROW_SITE_GENE_SEP_FILE
 expanded_df.to_excel(output_file, index=False)
 
 print(f"Expanded data saved to: {output_file}")

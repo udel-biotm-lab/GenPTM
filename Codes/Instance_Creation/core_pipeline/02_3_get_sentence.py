@@ -7,9 +7,8 @@ Runs a regex-based sentence splitter over every downloaded abstract and builds a
 Expects: Plain-text abstracts from step 1.
 Produces: sentence_details.xlsx (PMID, Sent_Index, Sent_Text).
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 

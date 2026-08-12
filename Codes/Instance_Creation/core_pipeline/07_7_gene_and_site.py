@@ -7,9 +7,8 @@ Combines the sentence-indexed gene/protein annotations with the filtered site an
 Expects: updated_gene_annotations.json (step 6) and the filtered site JSON (step 4).
 Produces: output_combined_data.xlsx.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 

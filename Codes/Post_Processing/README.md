@@ -31,22 +31,9 @@ which calls the 16 scripts in `core_pipeline/`, in order:
 | 15 | `15_12_mod_of_P.py` | Double-checks the modification actually applies to the entity |
 | 16 | `16_13_mod_prop.py` | Final fill-down, produces the finished predictions |
 
-## What's in `auxiliary/`
-
-`4_rules.py` and `12_modify.py` are earlier versions of steps 4 and 15,
-kept around mostly for comparison -- `run_pipeline.sh` calls the newer
-`4_rules_modify.py` and `12_mod_of_P.py` instead. `prepare_before_1.py`
-is a one-off helper for building the input step 1 expects when you're
-setting up a new PTM. `show_parsing.py` renders spaCy/benepar parse
-trees to SVG (see `trees_output/`), which is useful for figuring out why
-a rule in step 3 or 4 fired or didn't.
 
 ## Before you run this
 
-As with Instance Creation, most of these scripts have absolute paths
-left over from the original author's machine (things like
-`/home/shovan/nlputils/EDG_framework/Noun_Phrase/Outputs/UFM/...` -- the
-"UFM" there is just whichever PTM was being processed at the time, not a
-requirement). Update the paths near the top of each `core_pipeline/`
+Update the paths near the top of each `core_pipeline/`
 script before running, keeping each step's output filename consistent
 with what the next step expects.

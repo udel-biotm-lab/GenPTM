@@ -7,9 +7,8 @@ This is the in-house SITE recognizer described in Section 3.2.1 of the paper -- 
 Expects: Sentence/abstract text plus a MongoDB collection of site patterns.
 Produces: A JSON file of detected site mentions with their character offsets.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 

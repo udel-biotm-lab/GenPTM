@@ -6,20 +6,14 @@ site, and by which PTM. It's the code behind the paper *"GenPTM: A
 Generalizable Framework for Protein Post-Translational Modification
 Information Extraction from the Scientific Literature."*
 
-The original working code was a pile of scripts split across folders with
-inconsistent numbering, hard-coded personal file paths, and no real
-explanation of how one script's output fed the next. This version keeps
-every script's original logic untouched, but organizes it into the three
-stages the paper itself describes, with a README and a short explanation
-at the top of each script so you can actually tell what's going on.
-
 ## The three stages
 
 **Instance Creation** (`Codes/Instance_Creation/`) takes a list of PMIDs
 and turns them into model-ready sentences: it downloads the abstracts,
-finds candidate proteins and modification sites, and marks one candidate
-entity per sentence with `[E]...[/E]` tags. This matches Section 3.2.1
-and Figure 1 of the paper.
+finds candidate proteins and modification sites, marks one candidate
+entity per sentence with `[E]...[/E]` tags, and maps PTM-specific words
+to the generic `MODIFICATION`/`GROUP`/`PROTEIN`/`SITE` placeholders from
+Table 1. This matches Section 3.2.1 and Figure 1 of the paper.
 
 **BERT Model** (`Codes/BERT_Model/`) is the classifier itself -- a
 fine-tuned BiomedBERT that looks at one of those marked sentences and
@@ -50,8 +44,11 @@ GenPTM/
 ├── Codes/
 │   ├── Instance_Creation/
 │   │   ├── README.md
+│   │   ├── config.py             all file paths -- edit this to point at your data
+│   │   ├── pmids.txt             PMIDs to process, one per line
 │   │   ├── run_pipeline.sh       runs core_pipeline/ scripts in order
-│   │   ├── core_pipeline/        the 12 scripts run_pipeline.sh calls
+│   │   ├── core_pipeline/        the 13 scripts run_pipeline.sh calls
+│   │   ├── mapping_tables/       Table 1 trigger-word mapping, one file per PTM
 │   │   └── auxiliary/            earlier/alternate scripts, not called
 │   │                              by run_pipeline.sh (see README)
 │   ├── BERT_Model/
@@ -91,11 +88,12 @@ checkpoint:
 cd Codes/BERT_Model && python 02_evaluate_model.py
 ```
 
-Before you run anything, take a look through `Codes/Instance_Creation/`
-and `Codes/Post_Processing/`. A lot of those scripts still have absolute
-paths pointing at the original author's machine (things like
-`/home/shovan/...`), so you'll need to redirect those to your own data
-directories first. Each stage README calls this out again.
+Before you run anything: `Codes/Instance_Creation/config.py` is the one
+file to edit for that stage (your PMID list and the mapping table for
+your PTM -- see its README). `Codes/Post_Processing/` still has absolute
+paths pointing at the original author's machine in individual scripts,
+so redirect those to your own data directories first; its README calls
+this out again.
 
 ## Model weights
 

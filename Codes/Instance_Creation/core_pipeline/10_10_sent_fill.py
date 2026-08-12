@@ -7,17 +7,21 @@ Fills in the full sentence text for every candidate-entity row and flags any row
 Expects: updated_row_site_gene_sep.xlsx (step 9) and sentence_details.xlsx (step 2).
 Produces: for_html_excel.xlsx.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 
+import os
+import sys
 import pandas as pd
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import config
+
 # Load the Excel files
-updated_rows_path = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/updated_row_site_gene_sep.xlsx"
-sentence_details_path = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/sentence_details_test.xlsx"
+updated_rows_path = config.UPDATED_ROW_SITE_GENE_SEP_FILE
+sentence_details_path = config.SENTENCE_DETAILS_FILE
 
 updated_df = pd.read_excel(updated_rows_path)
 sentence_details_df = pd.read_excel(sentence_details_path)
@@ -64,7 +68,7 @@ else:
 final_df.sort_values(by=['docid', 'sentenceindex'], inplace=True)
 
 # Save the final DataFrame to an Excel file
-output_file = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/for_html_excel.xlsx"
+output_file = config.FOR_HTML_EXCEL_FILE
 final_df.to_excel(output_file, index=False)
 
 print(f"Final expanded data saved to: {output_file}")

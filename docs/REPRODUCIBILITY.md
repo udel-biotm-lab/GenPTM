@@ -63,17 +63,3 @@ stage -- coreference resolution and site-to-protein association, both
 implemented as spaCy dependency parses plus hand-written grammar rules
 modeled on the Extended Dependency Graph (EDG) tool. None of that has
 learned parameters, so it doesn't need a GPU, just CPU time.
-
-## What's new here versus what was already public
-
-The library list, model architecture, and training configuration above
-were all already present, just implicit, in the public notebooks under
-what used to be `Codes/Train and Test/`. This document makes them
-explicit and flags the one real discrepancy we found (the
-train/validation split). `Codes/BERT_Model/model.py`, `config.py`,
-`01_train_model.py`, and `02_evaluate_model.py` are that same notebook
-code, refactored into scripts that share one model definition instead of
-two separate copies that could drift apart. Every script in
-`Codes/Instance_Creation/` and `Codes/Post_Processing/` also now has a
-short note at the top explaining what it does, what it expects as input,
-and what it produces -- none of that existed in the original repository.

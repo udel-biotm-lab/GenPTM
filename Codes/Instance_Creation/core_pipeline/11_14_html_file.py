@@ -7,17 +7,21 @@ Turns the annotated sentences into a single HTML page, one section per PMID, wit
 Expects: for_html_excel.xlsx (step 10).
 Produces: output_abstracts_with_sites_proteins.html.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 
+import os
+import sys
 import pandas as pd
 import re
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import config
+
 # Load the Excel file
-file_path = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/for_html_excel.xlsx"
+file_path = config.FOR_HTML_EXCEL_FILE
 df = pd.read_excel(file_path)
 
 # Function to clean text by removing markup for genes and sites
@@ -91,7 +95,7 @@ for docid, group in grouped.groupby('docid'):
 html_content += '</body></html>'
 
 # Save HTML content to a file
-output_html_path = "/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/output_abstracts_with_sites_proteins.html"
+output_html_path = config.REVIEW_HTML_FILE
 with open(output_html_path, 'w') as file:
     file.write(html_content)
 

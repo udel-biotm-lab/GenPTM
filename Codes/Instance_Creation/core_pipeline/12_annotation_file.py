@@ -7,18 +7,22 @@ Parses the (ideally hand-checked) HTML annotation file back into structured spre
 Expects: output_abstracts_with_sites_proteins.html (step 11), curated by hand.
 Produces: extracted_entities.xlsx and extracted_entities_annotated.xlsx.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 
+import os
+import sys
 from bs4 import BeautifulSoup
 import pandas as pd
 import re
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import config
+
 # Load and parse the HTML file
-file_path = '/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/output_abstracts_with_sites_proteins.html'
+file_path = config.REVIEW_HTML_FILE
 with open(file_path, 'r', encoding='utf-8') as file:
     soup = BeautifulSoup(file, 'html.parser')
 
@@ -131,8 +135,8 @@ annotated_df = df.drop(columns=['Sent_Text']).rename(
     columns={'Sent_Text_Annotated': 'Sent_Text'}
 )
 
-output_path = '/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/extracted_entities.xlsx'
+output_path = config.EXTRACTED_ENTITIES_FILE
 plain_df.to_excel(output_path, index=False)
 
-annotated_output_path = '/home/shovan/nlputils/EDG_framework/Annotators_Data/Outputs/extracted_entities_annotated.xlsx'
+annotated_output_path = config.EXTRACTED_ENTITIES_ANNOTATED_FILE
 annotated_df.to_excel(annotated_output_path, index=False)

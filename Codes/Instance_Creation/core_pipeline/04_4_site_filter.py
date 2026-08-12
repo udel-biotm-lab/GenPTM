@@ -7,9 +7,8 @@ Removes duplicates and known false positives (via blacklist and digit-pattern ch
 Expects: The JSON from step 3.
 Produces: A filtered site JSON plus an Excel sheet of the surviving candidates.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 

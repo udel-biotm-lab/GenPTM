@@ -7,16 +7,19 @@ Given a list of PMIDs, pulls each abstract's BioC-XML and plain text via the Pub
 Expects: A text file of PMIDs, one per line.
 Produces: Per-PMID BioC-XML files and plain-text abstract files.
 
-Note: paths in this script still point at the original author's
-machine. Check the CONFIG block near the top before running --
-see the stage README for the expected directory layout.
+Note: file paths come from config.py, one level up. Edit that
+file -- not this one -- to point the pipeline at your own data.
 """
 
 
 import requests
 import os
+import sys
 import time
 import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+import config
 
 # Define the base directory relative to the script location
 base_dir = os.path.dirname(os.path.abspath(__file__))
@@ -24,7 +27,7 @@ print(base_dir)
 
 
 # Define the relative paths
-pmid_file_path = os.path.join(base_dir, '../oxford.txt')
+pmid_file_path = config.PMID_FILE
 output_dir = os.path.join(base_dir, '../biocxml_Sumo_Annot')
 text_output_dir = os.path.join(base_dir, '../Sumo_Annot_Text')
 
