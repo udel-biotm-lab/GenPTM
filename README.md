@@ -114,4 +114,4 @@ are unchanged from the original repository.
 
 ## Citing this work
 
-If you use GenPTM, please cite the paper.
+If you use GenPTM, please cite the paper, Bhowmik et al., "GenPTM: A Generalizable Framework for Protein Post-Translational Modification Information Extraction from the Scientific Literature"
