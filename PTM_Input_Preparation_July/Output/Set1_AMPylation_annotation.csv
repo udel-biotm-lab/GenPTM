@@ -1,0 +1,196 @@
+PMID,Sent_Index,Sentence,Entity,Protein,Site,Instance_No,Entity Replaced,Trigger Replaced
+12146952,0,Multicopy crystallographic refinement of a relaxed glutamine synthetase from Mycobacterium tuberculosis highlights flexible loops in the enzymatic mechanism and its regulation.,,,,0,No,No
+12146952,1,The crystal structure of [E]PROTEIN[/E] ( GS ) from Mycobacterium tuberculosis determined at 2.4 A resolution reveals citrate and GROUP bound in the active site.,glutamine synthetase,glutamine synthetase,,1,Yes,Yes
+12146952,1,The crystal structure of glutamine synthetase ( [E]PROTEIN[/E] ) from Mycobacterium tuberculosis determined at 2.4 A resolution reveals citrate and GROUP bound in the active site.,GS,GS,,2,Yes,Yes
+12146952,2,The structure was refined with strict 24-fold noncrystallographic symmetry (NCS) constraints and has an R-factor of 22.7% and an R-free of 25.5%.,,,,0,No,No
+12146952,3,Multicopy refinement using 10 atomic models and strict 24-fold NCS constraints further reduced the R-factor to 20.4% and the R-free to 23.2%.,,,,0,No,No
+12146952,4,"The multicopy model demonstrates the range of atomic displacements of catalytic and regulatory loops in glutamine synthesis, simulating loop motions.",,,,0,No,No
+12146952,5,A comparison with loop positions in substrate complexes of GS from Salmonella typhimurium shows that the Asp50 and Glu327 loops close over the active site during catalysis.,,,,0,No,No
+12146952,6,These loop closures are preceded by a conformational change of the Glu209 beta-strand upon metal ion or ATP binding that converts the enzyme from a relaxed to a taut state.,,,,0,No,No
+12146952,7,"We propose a model of the GS regulatory mechanism based on the loop motions in which MODIFICATION of the Tyr397 loop reverses the effect of metal ion binding, and regulates intermediate formation by preventing closure of the Glu327 loop.",,,,0,No,Yes
+15037612,0,MODIFICATION and catalytic properties of Mycobacterium tuberculosis [E]PROTEIN[/E] expressed in Escherichia coli versus mycobacteria.,glutamine synthetase,glutamine synthetase,,1,Yes,Yes
+15037612,1,"Bacterial glutamine synthetases (GSs) are complex dodecameric oligomers that play a critical role in nitrogen metabolism, converting ammonia and glutamate to glutamine.",,,,0,No,No
+15037612,2,"Recently published reports suggest that GS from Mycobacterium tuberculosis (MTb) may be a therapeutic target (Harth, G., and Horwitz, M.",,,,0,No,No
+15037612,3,A. (2003) Infect.,,,,0,No,No
+15037612,4,"Immun. 71, 456-464).",,,,0,No,No
+15037612,5,"In some bacteria, [E]PROTEIN[/E] is regulated via MODIFICATION of some or all of the subunits within the aggregate; catalytic activity is inversely proportional to the extent of MODIFICATION.",GS,GS,,1,Yes,Yes
+15037612,6,The MODIFICATION and deMODIFICATION of [E]PROTEIN[/E] are catalyzed by adenylyl transferase (ATase).,GS,GS,,1,Yes,Yes
+15037612,7,"Here, we demonstrate via electrospray ionization mass spectrometry that GS from pathogenic M. tuberculosis is MODIFIED by the Escherichia coli ATase.",,,,0,No,Yes
+15037612,8,The adenylyl group can be hydrolyzed by snake venom [E]PROTEIN[/E] to afford the unmodified enzyme.,phosphodiesterase,phosphodiesterase,,1,Yes,No
+15037612,9,"The site of MODIFICATION of MTb [E]PROTEIN[/E] by the E. coli ATase is Tyr-406 , as indicated by the lack of MODIFICATION of the Y406F mutant, and, as expected, is based on amino acid sequence alignments.",GS,GS,,1,Yes,Yes
+15037612,9,"The site of MODIFICATION of MTb GS by the E. coli ATase is [E]SITE[/E] , as indicated by the lack of MODIFICATION of the Y406F mutant, and, as expected, is based on amino acid sequence alignments.",Tyr-406,,Tyr-406,2,Yes,Yes
+15037612,10,"Using electrospray ionization mass spectroscopy methodology, we found that [E]PROTEIN[/E] is not MODIFIED when obtained directly from MTb cultures that are not supplemented with glutamine.",GS,GS,,1,Yes,Yes
+15037612,11,"Under these conditions, the highly related but non-pathogenic Mycobacterium bovis BCG yields partially ( approximately 25%) MODIFIED enzyme.",,,,0,No,Yes
+15037612,12,"Upon the addition of glutamine to the cultures, the MTb [E]PROTEIN[/E] becomes significantly MODIFIED ( approximately 30%), whereas the MODIFICATION of M. bovis BCG GS does not change.",GS,GS,,1,Yes,Yes
+15037612,12,"Upon the addition of glutamine to the cultures, the MTb GS becomes significantly MODIFIED ( approximately 30%), whereas the MODIFICATION of M. bovis BCG [E]PROTEIN[/E] does not change.",GS,GS,,2,Yes,Yes
+15037612,13,"Collectively, the results demonstrate that MTb [E]PROTEIN[/E] is a substrate for E. coli ATase, but only low MODIFICATION states are accessible.",GS,GS,,1,Yes,Yes
+15037612,14,This parallels the low MODIFICATION states observed for [E]PROTEIN[/E] from mycobacteria and suggests the intriguing possibility that MODIFICATION in the pathogenic versus non-pathogenic mycobacteria is differentially regulated.,GS,GS,,1,Yes,Yes
+16495669,0,Cloning and expression of Pseudomonas taetrolens Y-30 gene encoding glutamine synthetase: an enzyme available for theanine production by coupled fermentation with energy transfer.,,,,0,No,No
+16495669,1,Glutamine synthetase (GS) of Pseudomonas taetrolens Y-30 can form theanine from glutamic acid and ethylamine in a mixture where yeast fermentation of sugar is coupled for ATP regeneration (coupled fermentation with energy transfer).,,,,0,No,No
+16495669,2,"From a genomic DNA library of P. taetrolens Y-30, a clone containing 6 kbp insertional DNA fragment was selected by the PCR screening technique with specific oligonucleotide primers for the GS gene.",,,,0,No,No
+16495669,3,"The fragment had an open reading frame of the GS gene encoding a protein of 468 amino acids (molecular mass, 52 kDa).",,,,0,No,No
+16495669,4,"The deduced amino acid sequence showed a significant homology with that of P. syringae pv. tomato GS (97%), and all the amino acid residues were fully conserved, which concern with catalytic activity in other bacterial GS.",,,,0,No,No
+16495669,5,"A [E]SITE[/E] residue for MODIFICATION of GS was also found, and in vivo MODIFICATION was confirmed in P. taetrolens Y-30.",tyrosine,,tyrosine,1,Yes,Yes
+16495669,5,"A tyrosine residue for MODIFICATION of [E]PROTEIN[/E] was also found, and in vivo MODIFICATION was confirmed in P. taetrolens Y-30.",GS,GS,,2,Yes,Yes
+16495669,6,"The isolated GS gene was ligated into an expression vector (pET21a), and expressed in Escherichia coli AD494 (DE3).",,,,0,No,No
+16495669,7,The enzyme productivity in the expression system was 30-fold higher than that in P. taetrolens Y-30.,,,,0,No,No
+16495669,8,"Recombinant [E]PROTEIN[/E] had the same properties as those of unMODIFIED intrinsic GS , and formed theanine in the mixture of coupled fermentation with energy transfer.",GS,GS,,1,Yes,Yes
+16495669,8,"Recombinant GS had the same properties as those of unMODIFIED intrinsic [E]PROTEIN[/E] , and formed theanine in the mixture of coupled fermentation with energy transfer.",GS,GS,,2,Yes,Yes
+19039103,0,MODIFICATION of [E]PROTEIN[/E] by Vibrio VopS disrupts effector binding and downstream signaling.,Rho GTPases,Rho GTPases,,1,Yes,Yes
+19039103,0,MODIFICATION of Rho GTPases by Vibrio [E]PROTEIN[/E] disrupts effector binding and downstream signaling.,VopS,VopS,,2,Yes,Yes
+19039103,1,The Vibrio parahaemolyticus type III effector [E]PROTEIN[/E] is implicated in cell rounding and the collapse of the actin cytoskeleton by inhibiting Rho guanosine triphosphatases (GTPases).,VopS,VopS,,1,Yes,No
+19039103,2,"We found that [E]PROTEIN[/E] could act to covalently modify a conserved threonine residue on Rho , Rac , and Cdc42 with adenosine 5'-monophosphate (GROUP).",VopS,VopS,,1,Yes,Yes
+19039103,2,"We found that VopS could act to covalently modify a conserved [E]SITE[/E] residue on Rho , Rac , and Cdc42 with adenosine 5'-monophosphate (GROUP).",threonine,,threonine,2,Yes,Yes
+19039103,2,"We found that VopS could act to covalently modify a conserved threonine residue on [E]PROTEIN[/E] , Rac , and Cdc42 with adenosine 5'-monophosphate (GROUP).",Rho,Rho,,3,Yes,Yes
+19039103,2,"We found that VopS could act to covalently modify a conserved threonine residue on Rho , [E]PROTEIN[/E] , and Cdc42 with adenosine 5'-monophosphate (GROUP).",Rac,Rac,,4,Yes,Yes
+19039103,2,"We found that VopS could act to covalently modify a conserved threonine residue on Rho , Rac , and [E]PROTEIN[/E] with adenosine 5'-monophosphate (GROUP).",Cdc42,Cdc42,,5,Yes,Yes
+19039103,3,"The resulting MODIFICATION prevented the interaction of [E]PROTEIN[/E] with downstream effectors, thereby inhibiting actin assembly in the infected cell.",Rho GTPases,Rho GTPases,,1,Yes,Yes
+19039103,4,"Eukaryotic proteins were also directly modified with GROUP, potentially expanding the repertoire of posttranslational modifications for molecular signaling.",,,,0,No,Yes
+19362538,0,The [E]PROTEIN[/E] domain: regulation of cell signaling by MODIFICATION.,fic,fic,,1,Yes,Yes
+19362538,1,"We show that the secreted antigen, IbpA, of the respiratory pathogen Histophilus somni induces cytotoxicity in mammalian cells via its [E]PROTEIN[/E] domains.",Fic,Fic,,1,Yes,No
+19362538,2,[E]PROTEIN[/E] domains are defined by a core HPFxxGNGR motif and are conserved from bacteria to humans.,Fic,Fic,,1,Yes,No
+19362538,3,We demonstrate that the [E]PROTEIN[/E] domains of IbpA catalyze a unique reversible MODIFICATION event that uses ATP to add an GROUP to a conserved tyrosine residue in the switch I region of Rho GTPases .,Fic,Fic,,1,Yes,Yes
+19362538,3,We demonstrate that the Fic domains of [E]PROTEIN[/E] catalyze a unique reversible MODIFICATION event that uses ATP to add an GROUP to a conserved tyrosine residue in the switch I region of Rho GTPases .,IbpA,IbpA,,2,Yes,Yes
+19362538,3,We demonstrate that the Fic domains of IbpA catalyze a unique reversible MODIFICATION event that uses ATP to add an GROUP to a conserved [E]SITE[/E] residue in the switch I region of Rho GTPases .,tyrosine,,tyrosine,3,Yes,Yes
+19362538,3,We demonstrate that the Fic domains of IbpA catalyze a unique reversible MODIFICATION event that uses ATP to add an GROUP to a conserved tyrosine residue in the switch I region of [E]PROTEIN[/E] .,Rho GTPases,Rho GTPases,,4,Yes,Yes
+19362538,4,This modification requires the conserved [E]SITE[/E] of the Fic core motif and renders Rho GTPases inactive.,histidine,,histidine,1,Yes,No
+19362538,4,This modification requires the conserved histidine of the [E]PROTEIN[/E] core motif and renders Rho GTPases inactive.,Fic,Fic,,2,Yes,No
+19362538,4,This modification requires the conserved histidine of the Fic core motif and renders [E]PROTEIN[/E] inactive.,Rho GTPases,Rho GTPases,,3,Yes,No
+19362538,5,"We further demonstrate that the only human protein containing a [E]PROTEIN[/E] domain, huntingtin yeast-interacting protein E ( HYPE ), also MODIFIES Rho GTPases in vitro.",Fic,Fic,,1,Yes,Yes
+19362538,5,"We further demonstrate that the only human protein containing a Fic domain, [E]PROTEIN[/E] ( HYPE ), also MODIFIES Rho GTPases in vitro.",huntingtin yeast-interacting protein E,huntingtin yeast-interacting protein E,,2,Yes,Yes
+19362538,5,"We further demonstrate that the only human protein containing a Fic domain, huntingtin yeast-interacting protein E ( [E]PROTEIN[/E] ), also MODIFIES Rho GTPases in vitro.",HYPE,HYPE,,3,Yes,Yes
+19362538,5,"We further demonstrate that the only human protein containing a Fic domain, huntingtin yeast-interacting protein E ( HYPE ), also MODIFIES [E]PROTEIN[/E] in vitro.",Rho GTPases,Rho GTPases,,4,Yes,Yes
+19362538,6,"Thus, we classify [E]PROTEIN[/E] domain-containing proteins as a class of enzymes that mediate bacterial pathogenesis as well as a previously unrecognized eukaryotic posttranslational modification that may regulate key signaling events.",Fic,Fic,,1,Yes,No
+20622875,0,Structural basis of [E]PROTEIN[/E] -mediated MODIFICATION.,Fic,Fic,,1,Yes,Yes
+20622875,1,"The [E]PROTEIN[/E] family of adenylyltransferases, defined by a core HPFx(D/E)GN(G/K)R motif, consists of over 2,700 proteins found in organisms from bacteria to humans.",Fic,Fic,,1,Yes,No
+20622875,2,"The [E]PROTEIN[/E] ( IbpA ) from the bacterial pathogen Histophilus somni contains two Fic domains that adenylylate the switch1 tyrosine residue of Rho-family GTPases , allowing the bacteria to subvert host defenses.",immunoglobulin-binding protein A,immunoglobulin-binding protein A,,1,Yes,No
+20622875,2,"The immunoglobulin-binding protein A ( [E]PROTEIN[/E] ) from the bacterial pathogen Histophilus somni contains two Fic domains that adenylylate the switch1 tyrosine residue of Rho-family GTPases , allowing the bacteria to subvert host defenses.",IbpA,IbpA,,2,Yes,No
+20622875,2,"The immunoglobulin-binding protein A ( IbpA ) from the bacterial pathogen Histophilus somni contains two [E]PROTEIN[/E] domains that adenylylate the switch1 tyrosine residue of Rho-family GTPases , allowing the bacteria to subvert host defenses.",Fic,Fic,,3,Yes,No
+20622875,2,"The immunoglobulin-binding protein A ( IbpA ) from the bacterial pathogen Histophilus somni contains two Fic domains that adenylylate the switch1 [E]SITE[/E] residue of Rho-family GTPases , allowing the bacteria to subvert host defenses.",tyrosine,,tyrosine,4,Yes,No
+20622875,2,"The immunoglobulin-binding protein A ( IbpA ) from the bacterial pathogen Histophilus somni contains two Fic domains that adenylylate the switch1 tyrosine residue of [E]PROTEIN[/E] , allowing the bacteria to subvert host defenses.",Rho-family GTPases,Rho-family GTPases,,5,Yes,No
+20622875,3,"Here we present the structure of the second [E]PROTEIN[/E] domain of IbpA ( IbpAFic2 ) in complex with its substrate, Cdc42 .",Fic,Fic,,1,Yes,No
+20622875,3,"Here we present the structure of the second Fic domain of [E]PROTEIN[/E] ( IbpAFic2 ) in complex with its substrate, Cdc42 .",IbpA,IbpA,,2,Yes,No
+20622875,3,"Here we present the structure of the second Fic domain of IbpA ( [E]PROTEIN[/E] ) in complex with its substrate, Cdc42 .",IbpAFic2,IbpAFic2,,3,Yes,No
+20622875,3,"Here we present the structure of the second Fic domain of IbpA ( IbpAFic2 ) in complex with its substrate, [E]PROTEIN[/E] .",Cdc42,Cdc42,,4,Yes,No
+20622875,4,"[E]PROTEIN[/E] -bound Cdc42 mimics the GDI-bound state of Rho GTPases , with both its switch1 and switch2 regions gripped by IbpAFic2 .",IbpAFic2,IbpAFic2,,1,Yes,No
+20622875,4,"IbpAFic2 -bound [E]PROTEIN[/E] mimics the GDI-bound state of Rho GTPases , with both its switch1 and switch2 regions gripped by IbpAFic2 .",Cdc42,Cdc42,,2,Yes,No
+20622875,4,"IbpAFic2 -bound Cdc42 mimics the GDI-bound state of [E]PROTEIN[/E] , with both its switch1 and switch2 regions gripped by IbpAFic2 .",Rho GTPases,Rho GTPases,,3,Yes,No
+20622875,4,"IbpAFic2 -bound Cdc42 mimics the GDI-bound state of Rho GTPases , with both its switch1 and switch2 regions gripped by [E]PROTEIN[/E] .",IbpAFic2,IbpAFic2,,4,Yes,No
+20622875,5,Mutations disrupting the [E]PROTEIN[/E] - Cdc42 interface impair MODIFICATION and cytotoxicity.,IbpAFic2,IbpAFic2,,1,Yes,Yes
+20622875,5,Mutations disrupting the IbpAFic2 - [E]PROTEIN[/E] interface impair MODIFICATION and cytotoxicity.,Cdc42,Cdc42,,2,Yes,Yes
+20622875,6,"Notably, the switch1 [E]SITE[/E] of Cdc42 is MODIFIED in the structure, providing the first structural view for this post-translational modification.",tyrosine,,tyrosine,1,Yes,Yes
+20622875,6,"Notably, the switch1 tyrosine of [E]PROTEIN[/E] is MODIFIED in the structure, providing the first structural view for this post-translational modification.",Cdc42,Cdc42,,2,Yes,Yes
+20622875,7,We also show that the nucleotide-binding mechanism is conserved among [E]PROTEIN[/E] proteins and propose a catalytic mechanism for this recently discovered family of enzymes.,Fic,Fic,,1,Yes,No
+21822290,0,Modulation of Rab GTPase function by a protein phosphocholine transferase.,,,,0,No,No
+21822290,1,The intracellular pathogen Legionella pneumophila modulates the activity of host GTPases to direct the transport and assembly of the membrane-bound compartment in which it resides.,,,,0,No,No
+21822290,2,In vitro studies have indicated that the Legionella protein [E]PROTEIN[/E] post-translationally modifies the GTPase Rab1 by a process called MODIFICATION.,DrrA,DrrA,,1,Yes,Yes
+21822290,2,In vitro studies have indicated that the Legionella protein DrrA post-translationally modifies the GTPase [E]PROTEIN[/E] by a process called MODIFICATION.,Rab1,Rab1,,2,Yes,Yes
+21822290,3,Here we used mass spectrometry to investigate post-translational modifications to Rab1 that occur during infection of host cells by Legionella.,,,,0,No,No
+21822290,4,"Consistent with in vitro studies, [E]PROTEIN[/E] -mediated MODIFICATION of a conserved tyrosine residue in the switch II region of Rab1 was detected during infection.",DrrA,DrrA,,1,Yes,Yes
+21822290,4,"Consistent with in vitro studies, DrrA -mediated MODIFICATION of a conserved [E]SITE[/E] residue in the switch II region of Rab1 was detected during infection.",tyrosine,,tyrosine,2,Yes,Yes
+21822290,4,"Consistent with in vitro studies, DrrA -mediated MODIFICATION of a conserved tyrosine residue in the switch II region of [E]PROTEIN[/E] was detected during infection.",Rab1,Rab1,,3,Yes,Yes
+21822290,5,"In addition, a modification to an adjacent serine residue in Rab1 was discovered, which was independent of DrrA.",,,,0,No,No
+21822290,6,The Legionella effector protein AnkX was required for this modification.,,,,0,No,No
+21822290,7,Biochemical studies determined that AnkX directly mediates the covalent attachment of a phosphocholine moiety to Rab1.,,,,0,No,No
+21822290,8,This phosphocholine transferase activity used CDP-choline as a substrate and required a conserved histidine residue located in the FIC domain of the AnkX protein.,,,,0,No,No
+21822290,9,"During infection, AnkX modified both Rab1 and Rab35, which explains how this protein modulates membrane transport through both the endocytic and exocytic pathways of the host cell.",,,,0,No,No
+21822290,10,"Thus, phosphocholination of Rab GTPases represents a mechanism by which bacterial FIC-domain-containing proteins can alter host-cell functions.",,,,0,No,No
+25395623,0,Unfolded protein response-regulated [E]PROTEIN[/E] ( dFic ) protein reversibly MODIFIES BiP chaperone during endoplasmic reticulum homeostasis.,Drosophila Fic,Drosophila Fic,,1,Yes,Yes
+25395623,0,Unfolded protein response-regulated Drosophila Fic ( [E]PROTEIN[/E] ) protein reversibly MODIFIES BiP chaperone during endoplasmic reticulum homeostasis.,dFic,dFic,,2,Yes,Yes
+25395623,0,Unfolded protein response-regulated Drosophila Fic ( dFic ) protein reversibly MODIFIES [E]PROTEIN[/E] chaperone during endoplasmic reticulum homeostasis.,BiP,BiP,,3,Yes,Yes
+25395623,1,"Drosophila [E]PROTEIN[/E] (dFic) mediates MODIFICATION, a covalent attachment of GROUP (GROUP) from ATP to hydroxyl side chains of protein substrates.",Fic,Fic,,1,Yes,Yes
+25395623,2,"Here, we identified the endoplasmic reticulum (ER) chaperone [E]PROTEIN[/E] as a substrate for dFic and mapped the modification site to Thr-366 within the ATPase domain.",BiP,BiP,,1,Yes,No
+25395623,2,"Here, we identified the endoplasmic reticulum (ER) chaperone BiP as a substrate for [E]PROTEIN[/E] and mapped the modification site to Thr-366 within the ATPase domain.",dFic,dFic,,2,Yes,No
+25395623,2,"Here, we identified the endoplasmic reticulum (ER) chaperone BiP as a substrate for dFic and mapped the modification site to [E]SITE[/E] within the ATPase domain.",Thr-366,,Thr-366,3,Yes,No
+25395623,3,"The level of MODIFIED [E]PROTEIN[/E] in Drosophila S2 cells is high during homeostasis, whereas the level of MODIFIED BiP decreases upon the accumulation of misfolded proteins in the ER.",BiP,BiP,,1,Yes,Yes
+25395623,3,"The level of MODIFIED BiP in Drosophila S2 cells is high during homeostasis, whereas the level of MODIFIED [E]PROTEIN[/E] decreases upon the accumulation of misfolded proteins in the ER.",BiP,BiP,,2,Yes,Yes
+25395623,4,"Both dFic and [E]PROTEIN[/E] are transcriptionally activated upon ER stress, supporting the role of dFic in the unfolded protein response pathway.",BiP,BiP,,1,Yes,No
+25395623,5,"The inactive conformation of [E]PROTEIN[/E] is the preferred substrate for dFic , thus endorsing a model whereby MODIFICATION regulates the function of BiP as a chaperone, allowing acute activation of BiP by deMODIFICATION during an ER stress response.",BiP,BiP,,1,Yes,Yes
+25395623,5,"The inactive conformation of BiP is the preferred substrate for [E]PROTEIN[/E] , thus endorsing a model whereby MODIFICATION regulates the function of BiP as a chaperone, allowing acute activation of BiP by deMODIFICATION during an ER stress response.",dFic,dFic,,2,Yes,Yes
+25395623,5,"The inactive conformation of BiP is the preferred substrate for dFic , thus endorsing a model whereby MODIFICATION regulates the function of [E]PROTEIN[/E] as a chaperone, allowing acute activation of BiP by deMODIFICATION during an ER stress response.",BiP,BiP,,3,Yes,Yes
+25395623,5,"The inactive conformation of BiP is the preferred substrate for dFic , thus endorsing a model whereby MODIFICATION regulates the function of BiP as a chaperone, allowing acute activation of [E]PROTEIN[/E] by deMODIFICATION during an ER stress response.",BiP,BiP,,4,Yes,Yes
+25395623,6,"These findings not only present the first substrate of eukaryotic AMPylator but also provide a target for regulating the unfolded protein response, an emerging avenue for cancer therapy.",,,,0,No,No
+25601083,0,A novel link between [E]PROTEIN[/E] (filamentation induced by cAMP)-mediated MODIFICATION/MODIFICATION and the unfolded protein response.,Fic,Fic,,1,Yes,Yes
+25601083,1,The maintenance of endoplasmic reticulum (ER) homeostasis is a critical aspect of determining cell fate and requires a properly functioning unfolded protein response (UPR).,,,,0,No,No
+25601083,2,We have discovered a previously unknown role of a post-translational modification termed MODIFICATION/MODIFICATION in regulating signal transduction events during UPR induction.,,,,0,No,Yes
+25601083,3,"A family of enzymes, defined by the presence of a [E]PROTEIN[/E] (filamentation induced by cAMP) domain, catalyzes this MODIFICATION reaction.",Fic,Fic,,1,Yes,Yes
+25601083,4,"The human genome encodes a single Fic protein, called [E]PROTEIN[/E] ( Huntingtin yeast interacting protein E ), with adenylyltransferase activity but unknown physiological target(s).",HYPE,HYPE,,1,Yes,No
+25601083,4,"The human genome encodes a single Fic protein, called HYPE ( [E]PROTEIN[/E] ), with adenylyltransferase activity but unknown physiological target(s).",Huntingtin yeast interacting protein E,Huntingtin yeast interacting protein E,,2,Yes,No
+25601083,5,"Here, we demonstrate that [E]PROTEIN[/E] localizes to the lumen of the endoplasmic reticulum via its hydrophobic N terminus and MODIFIES the ER molecular chaperone, BiP , at Ser-365 and Thr-366 .",HYPE,HYPE,,1,Yes,Yes
+25601083,5,"Here, we demonstrate that HYPE localizes to the lumen of the endoplasmic reticulum via its hydrophobic N terminus and MODIFIES the ER molecular chaperone, [E]PROTEIN[/E] , at Ser-365 and Thr-366 .",BiP,BiP,,2,Yes,Yes
+25601083,5,"Here, we demonstrate that HYPE localizes to the lumen of the endoplasmic reticulum via its hydrophobic N terminus and MODIFIES the ER molecular chaperone, BiP , at [E]SITE[/E] and Thr-366 .",Ser-365,,Ser-365,3,Yes,Yes
+25601083,5,"Here, we demonstrate that HYPE localizes to the lumen of the endoplasmic reticulum via its hydrophobic N terminus and MODIFIES the ER molecular chaperone, BiP , at Ser-365 and [E]SITE[/E] .",Thr-366,,Thr-366,4,Yes,Yes
+25601083,6,[E]PROTEIN[/E] functions as a sentinel for protein misfolding and maintains ER homeostasis.,BiP,BiP,,1,Yes,No
+25601083,7,"We found that MODIFICATION enhances [E]PROTEIN[/E] 's ATPase activity, which is required for refolding misfolded proteins while coping with ER stress.",BiP,BiP,,1,Yes,Yes
+25601083,8,"Accordingly, [E]PROTEIN[/E] expression levels increase upon stress.",HYPE,HYPE,,1,Yes,No
+25601083,9,"Furthermore, siRNA-mediated knockdown of [E]PROTEIN[/E] prevents the induction of an unfolded protein response.",HYPE,HYPE,,1,Yes,No
+25601083,10,"Thus, we identify [E]PROTEIN[/E] as a new UPR regulator and provide the first functional data for Fic -mediated MODIFICATION in mammalian signaling.",HYPE,HYPE,,1,Yes,Yes
+25601083,10,"Thus, we identify HYPE as a new UPR regulator and provide the first functional data for [E]PROTEIN[/E] -mediated MODIFICATION in mammalian signaling.",Fic,Fic,,2,Yes,Yes
+26673894,0,MODIFICATION matches [E]PROTEIN[/E] activity to client protein load in the endoplasmic reticulum.,BiP,BiP,,1,Yes,Yes
+26673894,1,The endoplasmic reticulum (ER)-localized [E]PROTEIN[/E] chaperone BiP affects protein folding homeostasis and the response to ER stress.,Hsp70,Hsp70,,1,Yes,No
+26673894,1,The endoplasmic reticulum (ER)-localized Hsp70 chaperone [E]PROTEIN[/E] affects protein folding homeostasis and the response to ER stress.,BiP,BiP,,2,Yes,No
+26673894,2,"Reversible inactivating covalent modification of [E]PROTEIN[/E] is believed to contribute to the balance between chaperones and unfolded ER proteins, but the nature of this modification has so far been hinted at indirectly.",BiP,BiP,,1,Yes,No
+26673894,3,"We report that deletion of [E]PROTEIN[/E] , a gene encoding an ER-localized MODIFYING enzyme, abolished detectable modification of endogenous BiP enhancing ER buffering of unfolded protein stress in mammalian cells, whilst deregulated FICD activity had the opposite effect.",FICD,FICD,,1,Yes,Yes
+26673894,3,"We report that deletion of FICD , a gene encoding an ER-localized MODIFYING enzyme, abolished detectable modification of endogenous [E]PROTEIN[/E] enhancing ER buffering of unfolded protein stress in mammalian cells, whilst deregulated FICD activity had the opposite effect.",BiP,BiP,,2,Yes,Yes
+26673894,3,"We report that deletion of FICD , a gene encoding an ER-localized MODIFYING enzyme, abolished detectable modification of endogenous BiP enhancing ER buffering of unfolded protein stress in mammalian cells, whilst deregulated [E]PROTEIN[/E] activity had the opposite effect.",FICD,FICD,,3,Yes,Yes
+26673894,4,"In vitro, [E]PROTEIN[/E] MODIFIED BiP to completion on a single residue, Thr(518) .",FICD,FICD,,1,Yes,Yes
+26673894,4,"In vitro, FICD MODIFIED [E]PROTEIN[/E] to completion on a single residue, Thr(518) .",BiP,BiP,,2,Yes,Yes
+26673894,4,"In vitro, FICD MODIFIED BiP to completion on a single residue, [E]SITE[/E] .",Thr(518),,Thr(518),3,Yes,Yes
+26673894,5,"MODIFICATION increased, in a strictly [E]PROTEIN[/E] -dependent manner, as the flux of proteins entering the ER was attenuated in vivo.",FICD,FICD,,1,Yes,Yes
+26673894,6,"In vitro, [E]SITE[/E] MODIFICATION enhanced peptide dissociation from BiP 6-fold and abolished stimulation of ATP hydrolysis by J-domain cofactor.",Thr(518),,Thr(518),1,Yes,Yes
+26673894,6,"In vitro, Thr(518) MODIFICATION enhanced peptide dissociation from [E]PROTEIN[/E] 6-fold and abolished stimulation of ATP hydrolysis by J-domain cofactor.",BiP,BiP,,2,Yes,Yes
+26673894,7,These findings expose the molecular basis for covalent inactivation of [E]PROTEIN[/E] .,BiP,BiP,,1,Yes,No
+27918543,0,[E]PROTEIN[/E] acts bifunctionally to AMPylate and de-MODIFY the endoplasmic reticulum chaperone BiP .,FICD,FICD,,1,Yes,Yes
+27918543,0,FICD acts bifunctionally to AMPylate and de-MODIFY the endoplasmic reticulum chaperone [E]PROTEIN[/E] .,BiP,BiP,,2,Yes,Yes
+27918543,1,Protein folding homeostasis in the endoplasmic reticulum (ER) is defended by an unfolded protein response that matches ER chaperone capacity to the burden of unfolded proteins.,,,,0,No,No
+27918543,2,"As levels of unfolded proteins decline, a metazoan-specific FIC-domain-containing ER-localized enzyme ( [E]PROTEIN[/E] ) rapidly inactivates the major ER chaperone BiP by MODIFYING T518 .",FICD,FICD,,1,Yes,Yes
+27918543,2,"As levels of unfolded proteins decline, a metazoan-specific FIC-domain-containing ER-localized enzyme ( FICD ) rapidly inactivates the major ER chaperone [E]PROTEIN[/E] by MODIFYING T518 .",BiP,BiP,,2,Yes,Yes
+27918543,2,"As levels of unfolded proteins decline, a metazoan-specific FIC-domain-containing ER-localized enzyme ( FICD ) rapidly inactivates the major ER chaperone BiP by MODIFYING [E]SITE[/E] .",T518,,T518,3,Yes,Yes
+27918543,3,"Here we show that the single catalytic domain of [E]PROTEIN[/E] can also release the attached GROUP, restoring functionality to BiP .",FICD,FICD,,1,Yes,Yes
+27918543,3,"Here we show that the single catalytic domain of FICD can also release the attached GROUP, restoring functionality to [E]PROTEIN[/E] .",BiP,BiP,,2,Yes,Yes
+27918543,4,"Consistent with a role for endogenous [E]PROTEIN[/E] in de-MODIFYING BiP , FICD-/- hamster cells are hypersensitive to introduction of a constitutively MODIFYING, de-MODIFICATION-defective mutant FICD.",FICD,FICD,,1,Yes,Yes
+27918543,4,"Consistent with a role for endogenous FICD in de-MODIFYING [E]PROTEIN[/E] , FICD-/- hamster cells are hypersensitive to introduction of a constitutively MODIFYING, de-MODIFICATION-defective mutant FICD.",BiP,BiP,,2,Yes,Yes
+27918543,5,"These opposing activities hinge on a regulatory residue, [E]SITE[/E] , whose default state renders FICD a constitutive de-AMPylase in vitro.",E234,,E234,1,Yes,No
+27918543,5,"These opposing activities hinge on a regulatory residue, E234 , whose default state renders [E]PROTEIN[/E] a constitutive de-AMPylase in vitro.",FICD,FICD,,2,Yes,No
+27918543,6,"The location of [E]SITE[/E] on a conserved regulatory helix and the mutually antagonistic activities of FICD in vivo, suggest a mechanism whereby fluctuating unfolded protein load actively switches FICD from a de-AMPylase to an AMPylase.",E234,,E234,1,Yes,No
+27918543,6,"The location of E234 on a conserved regulatory helix and the mutually antagonistic activities of [E]PROTEIN[/E] in vivo, suggest a mechanism whereby fluctuating unfolded protein load actively switches FICD from a de-AMPylase to an AMPylase.",FICD,FICD,,2,Yes,No
+27918543,6,"The location of E234 on a conserved regulatory helix and the mutually antagonistic activities of FICD in vivo, suggest a mechanism whereby fluctuating unfolded protein load actively switches [E]PROTEIN[/E] from a de-AMPylase to an AMPylase.",FICD,FICD,,3,Yes,No
+29089387,0,[E]PROTEIN[/E] -mediated deMODIFICATION is not dependent on homodimerization and rescues toxic MODIFICATION in flies.,Fic,Fic,,1,Yes,Yes
+29089387,1,Protein chaperones play a critical role in proteostasis.,,,,0,No,No
+29089387,2,The activity of the major endoplasmic reticulum chaperone [E]PROTEIN[/E] ( GRP78 ) is regulated by Fic -mediated MODIFICATION during resting states.,BiP,BiP,,1,Yes,Yes
+29089387,2,The activity of the major endoplasmic reticulum chaperone BiP ( [E]PROTEIN[/E] ) is regulated by Fic -mediated MODIFICATION during resting states.,GRP78,GRP78,,2,Yes,Yes
+29089387,2,The activity of the major endoplasmic reticulum chaperone BiP ( GRP78 ) is regulated by [E]PROTEIN[/E] -mediated MODIFICATION during resting states.,Fic,Fic,,3,Yes,Yes
+29089387,3,"By contrast, during times of stress, [E]PROTEIN[/E] is deMODIFIED.",BiP,BiP,,1,Yes,Yes
+29089387,4,"Here, we show that excessive MODIFICATION by a constitutively active FicE247G mutant is lethal in Drosophila This lethality is cell-autonomous, as directed expression of the mutant FicE247G to the fly eye does not kill the fly but rather results in a rough and reduced eye.",,,,0,No,Yes
+29089387,5,Lethality and eye phenotypes are rescued by the deMODIFICATION activity of wild-type [E]PROTEIN[/E] .,Fic,Fic,,1,Yes,Yes
+29089387,6,"Consistent with [E]PROTEIN[/E] acting as a deMODIFICATION enzyme, its activity was both time- and concentration-dependent.",Fic,Fic,,1,Yes,Yes
+29089387,7,"Furthermore, [E]PROTEIN[/E] deMODIFICATION activity was sufficient to suppress the MODIFICATION activity mediated by the constitutively active FicE247G mutant in Drosophila S2 lysates.",Fic,Fic,,1,Yes,Yes
+29089387,8,"Further, we show that the dual enzymatic activity of [E]PROTEIN[/E] is, in part, regulated by Fic dimerization, as loss of this dimerization increases MODIFICATION and reduces deMODIFICATION of BiP .",Fic,Fic,,1,Yes,Yes
+29089387,8,"Further, we show that the dual enzymatic activity of Fic is, in part, regulated by [E]PROTEIN[/E] dimerization, as loss of this dimerization increases MODIFICATION and reduces deMODIFICATION of BiP .",Fic,Fic,,2,Yes,Yes
+29089387,8,"Further, we show that the dual enzymatic activity of Fic is, in part, regulated by Fic dimerization, as loss of this dimerization increases MODIFICATION and reduces deMODIFICATION of [E]PROTEIN[/E] .",BiP,BiP,,3,Yes,Yes
+33045733,0,Novel polyMODIFICATION-dependent neutralization mechanism of the HEPN/MNT toxin/antitoxin system.,,,,0,No,Yes
+33045733,1,The two-gene module HEPN/MNT is predicted to be the most abundant toxin/antitoxin (TA) system in prokaryotes.,,,,0,No,No
+33045733,2,"However, its physiological function and neutralization mechanism remains obscure.",,,,0,No,No
+33045733,3,"Here, we discovered that the [E]PROTEIN[/E] antitoxin (MNT-domain protein) acts as an adenylyltransferase and chemically modifies the HepT toxin (HEPN-domain protein) to block its toxicity as an RNase.",MntA,MntA,,1,Yes,No
+33045733,3,"Here, we discovered that the MntA antitoxin (MNT-domain protein) acts as an adenylyltransferase and chemically modifies the [E]PROTEIN[/E] toxin (HEPN-domain protein) to block its toxicity as an RNase.",HepT,HepT,,2,Yes,No
+33045733,4,Biochemical and structural studies revealed that [E]PROTEIN[/E] mediates the transfer of three GROUPS to a tyrosine residue next to the RNase domain of HepT in Shewanella oneidensis.,MntA,MntA,,1,Yes,Yes
+33045733,4,Biochemical and structural studies revealed that MntA mediates the transfer of three GROUPS to a [E]SITE[/E] residue next to the RNase domain of HepT in Shewanella oneidensis.,tyrosine,,tyrosine,2,Yes,Yes
+33045733,4,Biochemical and structural studies revealed that MntA mediates the transfer of three GROUPS to a tyrosine residue next to the RNase domain of [E]PROTEIN[/E] in Shewanella oneidensis.,HepT,HepT,,3,Yes,Yes
+33045733,5,"Furthermore, in vitro enzymatic assays showed that the three GROUPS are transferred to [E]PROTEIN[/E] by MntA consecutively with ATP serving as the substrate, and this polyMODIFICATION is crucial for reducing HepT toxicity.",HepT,HepT,,1,Yes,Yes
+33045733,5,"Furthermore, in vitro enzymatic assays showed that the three GROUPS are transferred to HepT by [E]PROTEIN[/E] consecutively with ATP serving as the substrate, and this polyMODIFICATION is crucial for reducing HepT toxicity.",MntA,MntA,,2,Yes,Yes
+33045733,5,"Furthermore, in vitro enzymatic assays showed that the three GROUPS are transferred to HepT by MntA consecutively with ATP serving as the substrate, and this polyMODIFICATION is crucial for reducing [E]PROTEIN[/E] toxicity.",HepT,HepT,,3,Yes,Yes
+33045733,6,"Additionally, the GSX10DXD motif, which is conserved among [E]PROTEIN[/E] proteins, is the key active motif for polyMODIFYING and neutralizing HepT .",MntA,MntA,,1,Yes,Yes
+33045733,6,"Additionally, the GSX10DXD motif, which is conserved among MntA proteins, is the key active motif for polyMODIFYING and neutralizing [E]PROTEIN[/E] .",HepT,HepT,,2,Yes,Yes
+33045733,7,"Thus, [E]PROTEIN[/E] / MntA represents a new type of TA system, and the polyMODIFICATION-dependent TA neutralization mechanism is prevalent in bacteria and archaea.",HepT,HepT,,1,Yes,Yes
+33045733,7,"Thus, HepT / [E]PROTEIN[/E] represents a new type of TA system, and the polyMODIFICATION-dependent TA neutralization mechanism is prevalent in bacteria and archaea.",MntA,MntA,,2,Yes,Yes
+33290744,0,HEPN-MNT Toxin-Antitoxin System: The HEPN Ribonuclease Is Neutralized by oligoMODIFICATION.,,,,0,No,Yes
+33290744,1,"Prokaryotic toxin-antitoxin (TA) systems are composed of a toxin capable of interfering with key cellular processes and its neutralizing antidote, the antitoxin.",,,,0,No,No
+33290744,2,"Here, we focus on the HEPN-MNT TA system encoded in the vicinity of a subtype I-D CRISPR-Cas system in the cyanobacterium Aphanizomenon flos-aquae.",,,,0,No,No
+33290744,3,"We show that HEPN acts as a toxic RNase, which cleaves off 4 nt from the 3' end in a subset of tRNAs, thereby interfering with translation.",,,,0,No,No
+33290744,4,"Surprisingly, we find that the [E]PROTEIN[/E] ( minimal nucleotidyltransferase ) antitoxin inhibits HEPN RNase through covalent di-MODIFICATION (diMODIFICATION) of a conserved tyrosine residue, Y109 , in the active site loop.",MNT,MNT,,1,Yes,Yes
+33290744,4,"Surprisingly, we find that the MNT ( [E]PROTEIN[/E] ) antitoxin inhibits HEPN RNase through covalent di-MODIFICATION (diMODIFICATION) of a conserved tyrosine residue, Y109 , in the active site loop.",minimal nucleotidyltransferase,minimal nucleotidyltransferase,,2,Yes,Yes
+33290744,4,"Surprisingly, we find that the MNT ( minimal nucleotidyltransferase ) antitoxin inhibits [E]PROTEIN[/E] RNase through covalent di-MODIFICATION (diMODIFICATION) of a conserved tyrosine residue, Y109 , in the active site loop.",HEPN,HEPN,,3,Yes,Yes
+33290744,4,"Surprisingly, we find that the MNT ( minimal nucleotidyltransferase ) antitoxin inhibits HEPN RNase through covalent di-MODIFICATION (diMODIFICATION) of a conserved [E]SITE[/E] residue, Y109 , in the active site loop.",tyrosine,,tyrosine,4,Yes,Yes
+33290744,4,"Surprisingly, we find that the MNT ( minimal nucleotidyltransferase ) antitoxin inhibits HEPN RNase through covalent di-MODIFICATION (diMODIFICATION) of a conserved tyrosine residue, [E]SITE[/E] , in the active site loop.",Y109,,Y109,5,Yes,Yes
+33290744,5,"Furthermore, we present crystallographic snapshots of the di-MODIFICATION reaction at different stages that explain the mechanism of [E]PROTEIN[/E] RNase inactivation.",HEPN,HEPN,,1,Yes,Yes
+33290744,6,"Finally, we propose that the HEPN-MNT system functions as a cellular ATP sensor that monitors ATP homeostasis and, at low ATP levels, releases active HEPN toxin.",,,,0,No,No
