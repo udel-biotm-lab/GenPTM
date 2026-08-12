@@ -37,15 +37,6 @@ adding a PTM type that isn't covered yet, build a new table with the
 same two columns and add it to `mapping_tables/`. Instances still get
 labeled by hand afterward, per Section 4.1.
 
-## What's in `auxiliary/`
-
-These scripts aren't called by `run_pipeline.sh`. Most of them are
-earlier or alternate takes on a step that got superseded later (for
-example, `11_ae.py` and `11_abbrev.py` are two different approaches to
-handling aliases that ended up folded into `annotation_file.py`), or
-small one-off utilities. Each file explains itself at the top. A couple
-of them, like `add_sent_text.py`, are genuinely useful if you're setting
-up data for a new PTM, even though they're outside the numbered flow.
 
 ## Before you run this
 
