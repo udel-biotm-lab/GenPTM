@@ -1,0 +1,30 @@
+# --- Core scientific / data stack -------------------------------------
+pandas
+numpy
+openpyxl              # .xlsx read/write via pandas
+scikit-learn
+
+# --- NLP -----------------------------------------------------------------
+spacy
+nltk
+regex
+fuzzywuzzy
+python-Levenshtein    # speeds up fuzzywuzzy
+beautifulsoup4
+requests
+
+# --- Deep learning (02_train_and_test) -----------------------------------
+torch                  # install the CUDA build matching your GPU, see
+                        # https://pytorch.org/get-started/locally/
+transformers>=4.30
+
+# --- Optional / used by specific auxiliary scripts ------------------------
+# pymongo              # 3_site_detector_tool.py (regex site lexicon store)
+# benepar              # show_parsing.py (constituency-tree visualisation)
+# svgling              # show_parsing.py
+# matplotlib           # confusion-matrix plotting in the original notebooks
+# seaborn              # confusion-matrix plotting in the original notebooks
+
+# After installing spaCy, download the small English model used throughout
+# 03_postprocessing:
+#   python -m spacy download en_core_web_sm
